@@ -1,6 +1,9 @@
 # Amylin-SERS-Peak-Stability
-How does the smoothing window affect peak positions detected in the amide I region of amylin SERS spectra? A Python reanalysis of published data.
-All dataset was downloaded from https://doi.org/10.6084/m9.figshare.23591901. This page will re-analyze the publied data, and extract insights if the smoothing window affect peak positions detected in the amide I region of amylin SERS spectra. The peaks will be compared with the data on the paper.
+How does the smoothing window affect peak positions detected in the amide I region of amylin SERS spectra? I explored this question in Python using a published surface-enhanced Raman spectroscopy (SERS) spectrum of human amylin (hIAPP). All dataset was downloaded from https://doi.org/10.6084/m9.figshare.23591901. This page will re-analyze the publied data, and extract insights if the smoothing window affect peak positions detected in the amide I region of amylin SERS spectra. I selected the 10 μM hIAPP spectrum recorded after 2 h of incubation at pH 5.5 from Figure 4c of the original study.
+
+I applied Savitzky–Golay filters with window lengths of 7, 15, and 25 points to the same spectrum, keeping the polynomial order fixed at 3. To track the band consistently, I identified negative local minima in the second derivative within a predefined interval of 1640–1670 cm⁻¹. All three windows yielded one minimum, but its position shifted from 1652.40 to 1654.93 cm⁻¹ as the window widened. This 2.53 cm⁻¹ difference shows how much a single processing choice affected the peak position reported for this spectrum.
+
+[Original study](https://doi.org/10.1038/s41467-023-42812-3) · [Source data on Figshare](https://doi.org/10.6084/m9.figshare.23591901)
 
 # Spectrum selection and initial visualization
 <img width="611" height="260" alt="image" src="https://github.com/user-attachments/assets/19184e1f-22ea-4095-986a-df94779bc0b5" />
